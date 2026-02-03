@@ -23,6 +23,7 @@ The developer is <strong>not responsible for misuse</strong>.</p>
 <li>TikTok</li>
 <li>Pinterest</li>
 <li>Apple</li>
+<li>Custom html upload option</li>
 </ul>
 </li>
 <li>Automatic credential capture (stored locally)</li>
