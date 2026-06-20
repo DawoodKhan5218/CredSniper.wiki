@@ -15,7 +15,7 @@ CredSniper is an **ESP8266 Wi‑Fi security assessment tool** that runs entirely
 | Category | Description |
 |----------|-------------|
 | **Evil Twin / Phishing** | Clones a target network and serves realistic login pages (6 social‑media templates included). |
-| **Router Rescue (PhiSiFi)** | Asks for the Wi‑Fi password via a fake firmware‑update page and verifies it against the real network. |
+| **Router Rescue ** | Asks for the Wi‑Fi password via a fake firmware‑update page and verifies it against the real network. |
 | **Deauthentication** | Single‑target or multi‑target (Deauth‑All) deauth attacks. Auto‑pauses during password verification. |
 | **Beacon Spam** | Creates 70+ fake networks (One Direction SSIDs) using channel‑hopping for maximum visibility. |
 | **Rogue AP** | Creates an open AP with a custom SSID and channel – no existing network required. |
